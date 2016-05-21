@@ -10,3 +10,10 @@ The scope for this project will be defined in MINIMAL expectations. Let the scop
 3. An internal admin application that will manage the website.   
 All additions to this website should be considered. Scope should NEVER impede on the creativity of the members of the club.     
 ##Milestones    
+     8/25/16    
+1. Implement the current website on the new framework.    
+2. Stabilize and standardize the blog functionality    
+3. Perhaps design an API that accepts JSON?    
+4. Decide how and where we are going to store the presentations.     
+5. Should we record our presentations?     
+6. What are the release rights going to be?     
