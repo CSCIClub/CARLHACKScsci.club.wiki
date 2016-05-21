@@ -18,5 +18,6 @@ All additions to this website should be considered. Scope should NEVER impede on
 2. Stabilize and standardize the blog functionality.    
 3. Design an API to blog that accepts JSON.    
 4. Decide how and where we are going to store the presentations.     
+
 ### Considerations    
 + Place ideas here!
