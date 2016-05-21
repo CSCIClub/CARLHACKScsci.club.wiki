@@ -1,6 +1,7 @@
 # Project Plan  
 ### Version:    
 + v0.0.1 5/21/16 - Andrew Morris    
+
 # Overview  
 The reason for this project is to project web applications programming and design for the members of the CSCI club. The side effects will be a way for the outside world to see the Computer Science Club from SCSU, a wiki for CSCI Club members, and a wiki for future CSCI Club leaders. This is an ongoing project that will be contributed by the members of the CSCI Club. It is expected that the CSCI Club leadership take responsibility in maintaining this website.    
 ##Approach   
